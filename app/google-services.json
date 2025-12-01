@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "625578004098",
+    "firebase_url": "https://huaranca-exapc4mv-default-rtdb.firebaseio.com",
+    "project_id": "huaranca-exapc4mv",
+    "storage_bucket": "huaranca-exapc4mv.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:625578004098:android:d7c23261dc3d86a1a5ee9b",
+        "android_client_info": {
+          "package_name": "com.example.huaranca_exapc4mv"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtxtb73ixePANwj8d23dAoVTrnLTpH228"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
